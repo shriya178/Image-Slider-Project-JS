@@ -71,14 +71,13 @@ JavaScript keeps track of the current image using an **index**.
 4. Click the **Previous** and **Next** buttons to change images.
 5. The images will also change automatically every 5 seconds.
 
+
 ## 🎥 Video Explanation
 
 Watch the complete project explanation video:
 
-👉 **[Click Here to Watch the Video]([YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1LYJPj-b_asoTnH-qaQ1EoVf5O-MqKf5p/view?usp=sharing))**
+👉 **[Click Here to Watch the Video](https://drive.google.com/file/d/1LYJPj-b_asoTnH-qaQ1EoVf5O-MqKf5p/view?usp=sharing))]
 
-**Google Drive Video:**
-Paste your Google Drive video link in place of `YOUR_GOOGLE_DRIVE_LINK_HERE`.
 
 ## 📸 Project Preview
 
